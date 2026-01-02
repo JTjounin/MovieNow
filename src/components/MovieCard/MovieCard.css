@@ -1,0 +1,23 @@
+.movie-card {
+    background: #020617;
+    border-radius: 12px;
+    padding: 0.6rem;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+
+}
+
+.movie-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.movie-card h3 {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.movie-card p {
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
