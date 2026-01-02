@@ -4,6 +4,8 @@ Aplicação web para explorar filmes e séries de forma rápida e intuitiva, com
 
 Projeto desenvolvido com foco em boas práticas de Front-end, componentização em React e experiência do usuário.
 
+Site: https://movie-now-black.vercel.app/
+
 🚀 Funcionalidades
 
 Busca por filmes e séries pelo título
